@@ -1,0 +1,11 @@
+{
+  "xcursor": {
+    "url": "https://github.com/ful1e5/XCursor-pro/releases/download/v2.0.2/XCursor-Pro-Red.tar.xz",
+    "sha256": "3569161d331b0bafc00f93f5f5deb9177b13ab10fee592e6b6c37fe658c53003"
+  },
+  "hyprcursor": {
+    "url": "https://codeload.github.com/0xk1f0/XCursor-Pro-Hyprcursor/tar.gz/d8e650a883a16b285986733c358fde09c9992611",
+    "sha256": "86a2dac61abeadf3ef6673b7065b0b2b3fb4eedebedffff5fe77655eb6c26dc3",
+    "commit": "d8e650a883a16b285986733c358fde09c9992611"
+  }
+}

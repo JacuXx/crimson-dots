@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+<defs>
+<linearGradient id="bg" x2="0.5" y2="1"><stop stop-color="#08090a"/><stop offset="1" stop-color="#4a0c14"/></linearGradient>
+<linearGradient id="bar" x2="0" y2="1"><stop stop-color="#0c0909"/><stop offset="1" stop-color="#481010"/></linearGradient>
+<linearGradient id="panel" x2="1" y2="1"><stop stop-color="#100c0c"/><stop offset="1" stop-color="#391515"/></linearGradient>
+</defs>
+<rect width="1440" height="900" fill="url(#bg)"/>
+<path d="m950 750 170-400 170 400m-260-160h180" fill="none" stroke="#a82935" opacity=".25"/>
+<path d="M0 0h68v900H0z" fill="url(#bar)"/>
+<g font-family="sans-serif" text-anchor="middle" fill="#fff1ef">
+<text x="34" y="54" font-size="30">✦</text><rect x="12" y="84" width="44" height="200" rx="22" fill="#291011"/>
+<text x="34" y="121" font-size="25">✦</text>
+<g fill="none" stroke="#e1c5c2" stroke-width="1.5"><rect x="25" y="136" width="18" height="13" rx="2"/><path d="m28 140 3 2-3 2m6 1h5"/></g>
+<text x="34" y="191" font-size="18">◇</text>
+<g fill="none" stroke="#e1c5c2" stroke-width="1.5"><rect x="25" y="208" width="18" height="13" rx="1"/><path d="M25 212h18m-11 0v9"/></g>
+<text x="34" y="264" font-size="20" opacity=".5">·</text>
+<text x="34" y="390" font-size="17" fill="#ff5c5c" transform="rotate(90 34 390)">Terminal</text>
+<g fill="none" stroke="#efb7ae" stroke-width="1.6"><rect x="27" y="641" width="14" height="13" rx="2"/><path d="M27 645h14m-10-7v6m6-6v6m-6 5h2m2 0h2m-6 3h2m2 0h2"/></g>
+<text x="34" y="685" font-size="23">12</text><text x="34" y="714" font-size="23">00</text><text x="34" y="737" font-size="15">pm</text>
+<rect x="12" y="760" width="44" height="60" rx="22" fill="#0a0708" stroke="#301012"/>
+<text x="34" y="789" font-size="23">⌁</text><text x="34" y="853" font-size="29" fill="#ff5c5c">⏻</text>
+</g>
+<g font-family="sans-serif" fill="#fff1ef">
+<text x="132" y="149" font-size="67" font-weight="700" letter-spacing="7">CRIMSON</text>
+<text x="137" y="198" font-size="22" fill="#e3b7b2" letter-spacing="5">HYPRLAND + CAELESTIA</text>
+<rect x="126" y="250" width="792" height="410" rx="20" fill="url(#panel)" stroke="#ad2835"/>
+<path d="M126 294h792" stroke="#702020"/>
+<circle cx="152" cy="272" r="5" fill="#ff5c5c"/><circle cx="172" cy="272" r="5" fill="#7c3434"/><circle cx="192" cy="272" r="5" fill="#582727"/>
+<text x="165" y="351" font-family="monospace" font-size="20" fill="#ff5c5c">&gt; crimson dots</text>
+<g font-family="monospace" font-size="17" fill="#e1c5c2">
+<text x="165" y="403">Negro carbón · rojo escarlata</text>
+<text x="165" y="444">Barra vertical y degradados suaves</text>
+<text x="165" y="485">Super + T    Cambiar tema</text>
+<text x="165" y="526">Super + W    Cambiar fondo</text>
+<text x="165" y="567">Super + M    Ocultar ventana</text>
+<text x="165" y="608">Super + ⇧ U  Recuperar ventana</text>
+<text x="165" y="640">Super + ⇧ W  Animación del fondo</text>
+</g>
+<text x="135" y="727" font-size="19" fill="#d39896">Instalación reversible · Rutas portables · Sin datos personales</text>
+<text x="135" y="839" font-size="13" fill="#a87676" letter-spacing="1">VISTA ILUSTRATIVA DEL TEMA</text>
+</g>
+</svg>

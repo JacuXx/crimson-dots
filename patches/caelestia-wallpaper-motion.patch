@@ -1,0 +1,85 @@
+--- a/modules/background/Wallpaper.qml
++++ b/modules/background/Wallpaper.qml
+@@ -1,6 +1,8 @@
+ pragma ComponentBehavior: Bound
+ 
+ import QtQuick
++import Quickshell
++import Quickshell.Io
+ import Caelestia.Config
+ import Caelestia.I18n
+ import qs.components
+@@ -15,6 +17,59 @@
+     property string source: Wallpapers.current
+     property CachingImage current
+     property bool completed
++
++    // Animación opcional. La imagen original y el estado de la paleta se conservan.
++    property bool motionEnabled: false
++    property bool sparksEnabled: true
++    property real motionStrength: 0.9
++    property real motionTime: 0
++    readonly property var motionMonitor: QsWindow.window ? Hypr.monitorFor(QsWindow.window.screen) : null
++    readonly property bool motionPaused: motionMonitor?.lastIpcObject.dpmsStatus === false
++        || (motionMonitor?.activeWorkspace?.toplevels.values.some(t => t.lastIpcObject.fullscreen > 0) ?? false)
++
++    clip: true
++
++    FileView {
++        path: Paths.config + "/minimal/wallpaper-motion.json"
++        watchChanges: true
++        printErrors: false
++        onFileChanged: reload()
++        onLoaded: {
++            try {
++                const settings = JSON.parse(text());
++                root.motionEnabled = settings.enabled === true;
++                root.sparksEnabled = settings.particles !== false;
++                root.motionStrength = Math.max(0, Math.min(1, settings.strength ?? 0.9));
++            } catch (error) {
++                root.motionEnabled = false;
++            }
++        }
++    }
++
++    Timer {
++        interval: 33
++        repeat: true
++        running: root.motionEnabled && root.visible && !root.motionPaused
++        onTriggered: root.motionTime += interval / 1000
++    }
++
++    Repeater {
++        model: 12
++
++        Rectangle {
++            required property int index
++            readonly property real cycle: ((root.motionTime / (12 + index * 1.2)) + index * 0.173) % 1
++            visible: root.motionEnabled && root.sparksEnabled && root.source !== ""
++            z: 1
++            width: index % 3 === 0 ? 2.5 : 1.4
++            height: width
++            radius: width / 2
++            color: "#ff3434"
++            opacity: root.motionStrength * 0.6 * 4 * cycle * (1 - cycle)
++            x: root.width * (0.05 + index * 0.08) + Math.sin(root.motionTime / 5 + index) * 7
++            y: root.height * (1.04 - cycle * 1.1)
++        }
++    }
+ 
+     onSourceChanged: {
+         if (!source)
+@@ -110,6 +165,13 @@
+             anchors.fill: parent
+ 
+             opacity: 0
++            layer.enabled: root.motionEnabled
++            layer.effect: ShaderEffect {
++                property var source
++                property real animationTime: root.motionTime
++                property real strength: root.motionStrength
++                fragmentShader: Qt.resolvedUrl("../../assets/wallpaper-motion.frag.qsb")
++            }
+ 
+             onStatusChanged: {
+                 if (status === Image.Ready)

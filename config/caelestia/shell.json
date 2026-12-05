@@ -1,0 +1,208 @@
+{
+  "appearance": {
+    "font": {
+      "workspaces": "Caelestia Anime Spaces",
+      "body": {
+        "small": {
+          "size": 9
+        }
+      }
+    },
+    "padding": {
+      "scale": 0.9
+    },
+    "rounding": {
+      "scale": 1
+    },
+    "spacing": {
+      "scale": 0.9
+    },
+    "transparency": {
+      "base": 0.9,
+      "enabled": true,
+      "layers": 0.45
+    }
+  },
+  "background": {
+    "desktopClock": {
+      "enabled": false
+    },
+    "visualiser": {
+      "enabled": false
+    }
+  },
+  "bar": {
+    "clock": {
+      "showDate": false,
+      "showIcon": true
+    },
+    "entries": [
+      {
+        "enabled": true,
+        "id": "logo"
+      },
+      {
+        "enabled": true,
+        "id": "workspaces"
+      },
+      {
+        "enabled": true,
+        "id": "spacer"
+      },
+      {
+        "id": "activeWindow",
+        "enabled": true
+      },
+      {
+        "enabled": true,
+        "id": "spacer"
+      },
+      {
+        "enabled": true,
+        "id": "tray"
+      },
+      {
+        "enabled": true,
+        "id": "clock"
+      },
+      {
+        "enabled": true,
+        "id": "statusIcons"
+      },
+      {
+        "enabled": true,
+        "id": "power"
+      }
+    ],
+    "persistent": true,
+    "showOnHover": false,
+    "statusIcons": [
+      {
+        "enabled": false,
+        "id": "lockStatus"
+      },
+      {
+        "enabled": true,
+        "id": "audio"
+      },
+      {
+        "enabled": false,
+        "id": "microphone"
+      },
+      {
+        "enabled": false,
+        "id": "kbLayout"
+      },
+      {
+        "enabled": true,
+        "id": "network"
+      },
+      {
+        "enabled": false,
+        "id": "bluetooth"
+      },
+      {
+        "enabled": true,
+        "id": "battery"
+      }
+    ],
+    "tray": {
+      "compact": true
+    },
+    "workspaces": {
+      "activeIndicator": false,
+      "activeLabel": "✦",
+      "activeTrail": false,
+      "displayType": "Text",
+      "label": "·",
+      "occupiedBg": false,
+      "occupiedLabel": "◇",
+      "showUnoccupied": true,
+      "showWindows": true,
+      "shown": 3,
+      "maxWindowIcons": 3,
+      "windowIcons": [
+        {
+          "regex": "^(Chatgpt|ChatGPT|Codex|openai.*)$",
+          "flags": "i",
+          "icon": "smart_toy"
+        },
+        {
+          "regex": "^(zen|zen-browser|firefox|chromium|google-chrome|brave-browser|vivaldi.*)$",
+          "flags": "i",
+          "icon": "web"
+        },
+        {
+          "regex": "^(kitty|Alacritty|foot|org\\.wezfurlong\\.wezterm)$",
+          "flags": "i",
+          "icon": "terminal"
+        },
+        {
+          "regex": "^(spotify|mpv|vlc)$",
+          "flags": "i",
+          "icon": "music_note"
+        },
+        {
+          "regex": "^(Thunar|org\\.xfce\\.thunar|org\\.gnome\\.Nautilus|dolphin)$",
+          "flags": "i",
+          "icon": "folder"
+        },
+        {
+          "regex": "steam(_app_(default|[0-9]+))?",
+          "icon": "sports_esports"
+        }
+      ]
+    },
+    "activeWindow": {
+      "compact": true,
+      "inverted": false,
+      "showOnHover": false
+    }
+  },
+  "border": {
+    "rounding": 14,
+    "thickness": 6
+  },
+  "dashboard": {
+    "enabled": true,
+    "showOnHover": false,
+    "showPerformance": true,
+    "showWeather": true
+  },
+  "general": {
+    "apps": {
+      "audio": [
+        "pavucontrol"
+      ],
+      "explorer": [
+        "Thunar"
+      ],
+      "terminal": [
+        "kitty"
+      ]
+    },
+    "idle": {
+      "timeouts": []
+    },
+    "logo": "@CONFIG_HOME@/caelestia/minimal/assets/ayanokoji-stencil.png",
+    "sessionGifSpeed": 1.0
+  },
+  "launcher": {
+    "showOnHover": false
+  },
+  "lock": {
+    "enableFprint": false,
+    "useWallpaper": true
+  },
+  "paths": {
+    "wallpaperDir": "@DATA_HOME@/crimson-dots/wallpapers",
+    "sessionGif": "@CONFIG_HOME@/caelestia/minimal/assets/horikita-session-transparent.gif"
+  },
+  "services": {
+    "clockFormat": "TwelveHour",
+    "smartScheme": false
+  },
+  "sidebar": {
+    "enabled": true
+  }
+}

@@ -1,0 +1,12 @@
+* text=auto
+*.sh text eol=lf
+*.py text eol=lf
+*.lua text eol=lf
+*.png binary
+*.gif binary
+*.ttf binary
+*.mp4 binary
+
+# Conservar avisos originales y espacios de contexto de los parches.
+licenses/* -whitespace
+patches/*.patch -whitespace

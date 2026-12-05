@@ -1,0 +1,14 @@
+--- a/modules/bar/components/StatusIcons.qml
++++ b/modules/bar/components/StatusIcons.qml
+@@ -40,7 +40,10 @@
+         return false;
+     }
+ 
+-    color: Colours.tPalette.m3surfaceContainer
++    readonly property bool crimsonBackground: Colours.palette.m3primary.toString() === "#ff5c5c"
++    color: crimsonBackground ? "#f20a0708" : Colours.tPalette.m3surfaceContainer
++    border.width: crimsonBackground ? 1 : 0
++    border.color: crimsonBackground ? "#301012" : "transparent"
+     radius: Tokens.rounding.full
+ 
+     clip: true
